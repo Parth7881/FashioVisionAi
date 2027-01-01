@@ -1,4 +1,4 @@
-# FashionVision AI
+# FashionVision-AI trial phase 1 
 
 Premium, high-fidelity AI Fashion Assistant (Virtual Mirror) that uses Computer Vision to determine physical attributes and provide virtual try-on recommendations.
 
